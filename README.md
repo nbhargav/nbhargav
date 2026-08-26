@@ -2,6 +2,8 @@
 
 
 ### Cloud DevOps Engineer | Infrastructure Architect . SRE | AWS . Azure . GCP |   
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bhargav_Prasad-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/prasadn13)
+
 <!--
 **nbhargav/nbhargav** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
